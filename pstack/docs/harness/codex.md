@@ -56,6 +56,12 @@ The required child instruction document is bundled at `<pstack>/skills/poteto-mo
 
 External helpers require separate capability discovery. Cursor's built-in `create-skill` maps to the installed Codex system `skill-creator` SKILL.md or the host's equivalent authoring skill. Resolve its actual absolute path from the live skill catalog. Other named plugins, skills, drivers, and integrations are not supplied merely because a workflow names them. Discover an installed equivalent and inspect its instructions and tools. If a mandatory helper is missing, mark the dependent gate blocked and continue independent work. Do not invent plugin names, paths, tools, or successful gates.
 
+## Statechart and reframe capabilities
+
+Lean proof mode in `statechart` requires the toolchain pinned by its bundled SKILL.md. Resolve it through `LEAN_SYSROOT`, PATH, or the checksum-pinned mise download, subject to host permissions. Unsupported pins fail rather than changing versions. Extraction elaborates package code and runs `lake setup-file`, which can write `.lake/` and `lake-manifest.json`; use a disposable package copy when the original must stay clean. Pass a scratch `--out` directory. The generated charts explain proof trust and do not replace a standalone build or axiom verification. Follow the bundled exit-code definitions when reporting findings. Image rendering requires the external packages specified in `skills/statechart/references/render.md`; report a missing runtime or renderer as an unavailable capability.
+
+`reframe` requires opening every cited source and confirming that it uses the proposed term. Use the host's supported browsing tools and retain only verified citations. Report unavailable browsing rather than claiming sources were checked.
+
 ## Paths and history
 
 | Cursor term | Codex action |
